@@ -1,0 +1,144 @@
+.app {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.project-selector input {
+    padding: 5px;
+    margin-right: 5px;
+}
+
+.project-selector button {
+    padding: 5px 10px;
+    margin-right: 5px;
+}
+
+.project-tabs {
+    margin-top: 10px;
+}
+
+.project-tabs button {
+    margin-right: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.project-tabs button.active {
+    background-color: #007bff;
+    color: white;
+}
+
+.project {
+    margin-top: 20px;
+    border-top: 1px solid #ccc;
+    padding-top: 20px;
+}
+
+.goals ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.goals li {
+    cursor: pointer;
+    padding: 5px 0;
+}
+
+.goals li.done {
+    text-decoration: line-through;
+    color: gray;
+}
+
+textarea {
+    width: 100%;
+    height: 80px;
+    margin-top: 5px;
+}
+
+input[type="date"] {
+    margin-top: 5px;
+    padding: 5px;
+}
+
+.tasks {
+    margin-top: 20px;
+}
+
+.tasks input[type="text"] {
+    padding: 5px;
+    margin-right: 5px;
+}
+
+.tasks button {
+    padding: 5px 10px;
+    margin-right: 5px;
+}
+
+.tasks ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.tasks li {
+    cursor: pointer;
+    padding: 5px 0;
+}
+
+.tasks li.done {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.tasks label {
+    cursor: pointer;
+}
+
+.project-toggle {
+    margin-top: 30px;
+}
+
+.project-section {
+    margin-top: 10px;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+}
+
+.delete-task {
+    margin-left: 10px;
+    background: transparent;
+    border: none;
+    color: #d00;
+    font-size: 18px;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+.delete-task:hover {
+    color: #a00;
+}
+
+.delete-project {
+    background: transparent;
+    border: none;
+    color: #d00;
+    font-size: 16px;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+.delete-project:hover {
+    color: #a00;
+}
+
+.project-text textarea {
+    width: 100%;
+    height: 60px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
